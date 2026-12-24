@@ -4,67 +4,88 @@
 
 <p align="center"><a href="#demo">Demo</a> · <a href="#installation">Install</a> · <a href="#usage">Usage</a> · <a href="README.fa.md" lang="fa" dir="rtl">راهنمای فارسی</a></p>
 
-# Persian RTL UI
+# Persian Content & RTL UI
 
-A [Codex skill](persian-rtl-ui/SKILL.md) and optional [Cursor rule](rules/persian-rtl-ui.mdc) for Persian interfaces and bilingual documentation. It guides your coding agent through RTL layout, Persian typography and mixed text so commands, file paths and version numbers stay readable and copy correctly.
+Install [one skill](persian-rtl-ui/SKILL.md) to edit Persian writing, fix right-to-left layouts, or do both. The existing name `$persian-rtl-ui` still works.
+
+## Installation
+
+Run this once in your project with Node.js installed.
+
+```sh
+npx skills add ardavanshamroshan/persian-rtl-ui --skill persian-rtl-ui --agent codex
+```
+
+Open a fresh Codex chat. Both guides are included. If you already installed the skill manually, update that copy instead of installing a second one.
+
+<details>
+<summary>Manual installation or update for Codex</summary>
+
+Back up any local edits first. From a new directory, copy the complete skill folder, including its `references` directory.
+
+```sh
+git clone https://github.com/ardavanshamroshan/persian-rtl-ui.git
+cd persian-rtl-ui
+mkdir -p "$HOME/.codex/skills"
+cp -R persian-rtl-ui "$HOME/.codex/skills/"
+```
+
+</details>
+
+<details>
+<summary>Cursor</summary>
+
+For a project rule, copy [persian-rtl-ui.mdc](rules/persian-rtl-ui.mdc) into `.cursor/rules/`. It contains both guides. Mention `@persian-rtl-ui` with the same mode names. The rule sets `alwaysApply: false`.
+
+</details>
+
+## Usage
+
+Type the mode after the skill name. The phrases are case-insensitive. You can also describe the work in English or Persian.
+
+### Persian content
+
+Use the [writing guide](persian-rtl-ui/references/persian-content.md) for grammar, spelling, half-spaces, punctuation, terminology and lesson structure. Layout stays unchanged.
+
+```text
+$persian-rtl-ui persian content
+Proofread docs/fa/. Fix grammar and unnatural translations. Preserve code and links.
+```
+
+### Persian RTL UI
+
+Use the [interface guide](persian-rtl-ui/references/rtl-ui.md) for layout, typography, navigation, search and mixed-direction text. Article wording stays unchanged.
+
+```text
+$persian-rtl-ui persian rtl ui
+Center the mobile search icon and check list markers in both languages.
+```
+
+### Both
+
+```text
+$persian-rtl-ui both
+Review the Persian lessons and their layout. Report writing and UI issues separately.
+```
+
+Ask for a review to get suggestions, or ask for fixes to edit the source. If you only name a mode, the skill reviews the current selection or asks what to check.
 
 ## Demo
+
+### Persian writing
+
+<p dir="rtl" lang="fa"><strong>پیش از ویرایش</strong> — در صورتی که درخواست ها معتبر نباشند، پیام خطا نمایش داده می شود.</p>
+<p dir="rtl" lang="fa"><strong>پس از ویرایش</strong> — اگر درخواست‌ها معتبر نباشند، پیام خطا نمایش داده می‌شود.</p>
+
+The revision simplifies the opening and corrects half-spaces in the plural noun and verb.
+
+### Mobile layout
 
 The same [System Design lesson](https://ardavanshamroshan.github.io/system-design/fa/fundamentals/big-o) at 375 px. The search icon sits in the center of its button, the quote border moves to the right, and Persian list numbers fit inside the page.
 
 | Before | After |
 | :---: | :---: |
 | <img src="assets/before.png" width="300" alt="The quote border is on the left and list numbers touch the right edge."> | <img src="assets/after.png" width="300" alt="The quote border sits on the right and Persian list numbers have space in the margin."> |
-
-## Installation
-
-Clone the repository once.
-
-```sh
-git clone https://github.com/ardavanshamroshan/persian-rtl-ui.git
-cd persian-rtl-ui
-```
-
-### Codex
-
-Copy the skill and its display metadata into your personal skills directory. Back up any local edits to an existing copy first.
-
-```sh
-mkdir -p "$HOME/.codex/skills"
-cp -R persian-rtl-ui "$HOME/.codex/skills/"
-```
-
-Start a new Codex chat in the project you want to review.
-
-### Cursor
-
-From the clone, replace the example path with your project directory.
-
-```sh
-project="/path/to/your/project"
-mkdir -p "$project/.cursor/rules"
-cp rules/persian-rtl-ui.mdc "$project/.cursor/rules/"
-```
-
-The rule sets `alwaysApply: false`. Mention `@persian-rtl-ui` in Cursor when you want to use it.
-
-## Usage
-
-Start with a review to see which pages and shared templates need work.
-
-```text
-$persian-rtl-ui Audit the Persian docs at 320 px, 375 px and desktop.
-Check the menu, search, numbered lists and inline commands.
-Report the affected routes and shared causes without editing files.
-```
-
-Then ask for a fix and specify what to preserve.
-
-```text
-$persian-rtl-ui Fix the shared layout and Markdown renderer.
-Preserve English pages, URLs and copyable code. Rebuild the docs,
-test both languages and list any pages you could not verify.
-```
 
 ### Mixed text
 

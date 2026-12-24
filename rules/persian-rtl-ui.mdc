@@ -1,12 +1,158 @@
 ---
-description: Build, fix, or audit Persian (Farsi, فارسی) web interfaces and bilingual documentation. Use for RTL layout, Persian typography, mixed Persian and English content, localized navigation, forms, search, or mobile rendering. Ordinary Persian chat replies are outside this skill.
+description: Write, proofread or review Persian (Farsi, فارسی) content and build or audit Persian RTL interfaces. Use “Persian content” for grammar, spelling, نیم‌فاصله, terminology and lessons, “Persian RTL UI” for layout, typography, navigation and mixed-direction rendering, or both for a combined task. Ordinary Persian conversation is outside this skill.
 alwaysApply: false
 ---
 
+# Persian content and RTL UI
+
+## Choose the scope
+
+Treat the following phrases as mode selectors, ignoring capitalization. Infer the same scope from the requested work in English or Persian. The skill name alone does not select a mode.
+
+- **Persian content** (محتوای فارسی) — Read the Persian writing guide below. Write or edit prose, including user-facing strings in scope. Leave layout, CSS and rendering logic untouched.
+- **Persian RTL UI** (رابط کاربری راست‌به‌چپ) — Read the RTL UI guide below. Work on structure, styling, bidirectional text and interactions. Preserve article wording. Flag copy issues separately.
+- **Both** (هر دو) — If both modes are requested, read both guides. Review the source text first, then check the rendered result with the final wording. Check wrapping, heading links and search after text changes.
+
+Use only the relevant guide for a single mode. For a general Persian documentation review with no narrower scope, cover both. A review or audit is read-only unless the user asks for changes. If only a mode is supplied, use the selected text, file or page as the review target. If there is no target, ask for it.
+
+## Protect the source
+
+Preserve technical meaning, factual claims, code, identifiers, commands, URLs, versions, original errors, sample data and quoted source text. Edit human-readable prose separately from syntax and markup. Keep translations and English content within the requested scope. Preserve heading IDs and working links when editing headings.
+
+## Persian content checks
+
+Apply these checks only to content work. Use the project's glossary, register and numeral convention where specified.
+
+1. Check agreement, word order, spelling, Persian ی and ک, half-spaces, ezafe, punctuation and ambiguous references. Separate definite errors from optional style preferences. Prefer natural phrasing over literal translations.
+2. Keep terminology consistent. Explain an unfamiliar term in context. For lessons, check the goal, prerequisites, examples, exercise and expected result where relevant. Adapt the structure to the material.
+3. Re-read the revised passage for meaning and fluency. Compare technical literals and links with the source, including digits and operators. For documentation changes, run the relevant build or link checks when available.
+
+Report what you reviewed, any changes and any checks you could not run. For combined work, separate writing findings from UI findings. In a review, cite the affected passage or component and give a concrete correction. Do not claim a proofreading pass based on visual tests alone.
+
+# شیوه‌نامهٔ نگارش محتوای فارسی برای آموزش مهندسی نرم‌افزار
+
+نسخهٔ ۰٫۱ — راهنمای نویسندگان و ویراستاران
+
+**اصل راهنما** — خواننده باید بتواند با یک بار خواندن توضیح، مثال را دنبال کند و بداند در تمرین چه کاری از او انتظار می‌رود.
+
+## ۱. زبان و لحن
+
+- درس‌نامه، مستندات، راهنما، صورت تمرین، پرسش‌های آزمون، بازخورد و گزارش پیشرفت را به فارسی بنویسید.
+- از فارسی معیار و امروزی استفاده کنید. لحن صمیمی و حرفه‌ای باشد. از عبارت‌های اداری، تعارف و شکسته‌نویسی بپرهیزید.
+- در دستورها مخاطب را با «شما» خطاب کنید. معمولاً خود فعل کافی است. بنویسید «کد را اجرا کنید». برای توضیح گام‌های مشترک می‌توانید بگویید «حالا خروجی را بررسی می‌کنیم».
+- هر بند را به یک نکته اختصاص دهید. اگر یک جمله چند مرحله را توضیح می‌دهد، آن را به چند جمله یا گام کوتاه تقسیم کنید.
+- تا جایی که برای فهم موضوع مفید است، انجام‌دهندهٔ کار را نام ببرید. اگر «آن» یا «این» ممکن است به چند چیز اشاره کند، نام دقیق را تکرار کنید.
+- برای فارسی‌زبانان مناطق مختلف بنویسید. از تعبیرهای محلی که فهم مثال به آن‌ها وابسته است، بپرهیزید.
+
+### ترجیح‌های سبکی
+
+عبارت‌های ستون اول لزوماً غلط نیستند. در این محصول، برای روان‌تر شدن متن، صورت کوتاه‌تر را ترجیح می‌دهیم.
+
+| عبارت طولانی یا اداری | پیشنهاد روان‌تر |
+|---|---|
+| می‌باشد | است |
+| می‌نماید | می‌کند |
+| به منظور | برای |
+| در صورتی که | اگر |
+| مورد استفاده قرار می‌گیرد | استفاده می‌شود |
+| درخواست توسط سرور مورد پردازش قرار می‌گیرد. | سرور درخواست را پردازش می‌کند. |
+
+## ۲. دستور زبان، املا و نشانه‌گذاری
+
+- شخص و شمار فعل را با فاعل هماهنگ کنید. «وقتی کد را اجرا می‌کنید، نتیجه را می‌بینید.»
+- ترتیب جمله را طبیعی نگه دارید. جمله را از روی ساختار انگلیسی کلمه‌به‌کلمه ترجمه نکنید.
+- در متن فارسی از «ی» و «ک» فارسی استفاده کنید. این قاعده را روی کد، دادهٔ نمونه و متن اصلی خطا اعمال نکنید.
+- در فعل‌ها، پسوند جمع و ترکیب‌هایی مانند نمونه‌های زیر نیم‌فاصله بگذارید.
+
+| با فاصلهٔ نامناسب | نگارش پیشنهادی |
+|---|---|
+| می شود، نمی دانید | می‌شود، نمی‌دانید |
+| داده ها، درخواست ها | داده‌ها، درخواست‌ها |
+| برنامه نویسی، نرم افزار | برنامه‌نویسی، نرم‌افزار |
+| پیاده سازی، به روزرسانی | پیاده‌سازی، به‌روزرسانی |
+| درس نامه، پیش نیاز | درس‌نامه، پیش‌نیاز |
+
+- برای اضافه پس از «ه» غیرملفوظ، در سراسر محصول یک شیوه را به کار ببرید. نمونه‌های این شیوه‌نامه «صفحهٔ اصلی»، «بدنهٔ درخواست» و «قاعدهٔ انتشار» هستند.
+- از ویرگول فارسی «،»، علامت پرسش فارسی «؟» و گیومهٔ «فارسی» استفاده کنید. نقطه، ویرگول و علامت پرسش را به واژهٔ پیش از خود بچسبانید. اگر متن ادامه دارد، پس از نشانه یک فاصله بگذارید.
+- میان گیومه یا پرانتز و عبارت داخل آن فاصله نگذارید. بنویسید «مسیریابی (Routing)».
+- در نثر فارسی اعداد را فارسی بنویسید. در کد، دستور، نشانی، شمارهٔ نسخه و خروجی واقعی، شکل اصلی را حفظ کنید. برای نمونه بنویسید «برای دریافت ۳ محصول، درخواست `GET /products?limit=3` را بفرستید.»
+
+## ۳. اصطلاحات فنی و نمایش کد
+
+- برای هر مفهوم یک نام ثابت در واژه‌نامهٔ مشترک ثبت کنید. در نخستین کاربرد، اگر به جست‌وجو یا فهم مطلب کمک می‌کند، اصطلاح اصلی را در پرانتز بیاورید. در ادامه همان معادل منتخب را به کار ببرید.
+- از معادل‌های نامأنوس و تغییر پی‌درپی اصطلاح‌ها بپرهیزید. اگر واژه‌ای برای مخاطب تازه است، کارکرد آن را با یک مثال کوتاه توضیح دهید.
+- نام محصول و کتابخانه، شناسه‌ها، مسیرها، گزینه‌های خط فرمان و متن خطا را عیناً حفظ کنید. معنی خطا و روش رفع آن را به فارسی بنویسید.
+- متن فارسی را راست‌به‌چپ و کد، فرمان، نشانی و خروجی را چپ‌به‌راست نمایش دهید. عبارت‌های فنی کوتاه را در قالب کد درون‌خطی قرار دهید. نشانهٔ پایان جمله را بیرون از کد بگذارید.
+- نام فایل، محل تغییر و خروجی مورد انتظار را مشخص کنید. اگر مثال ناقص است، بگویید کدام بخش از برنامه را نشان می‌دهد.
+
+| اصطلاح | شکل پیشنهادی در نخستین کاربرد |
+|---|---|
+| Request | درخواست (Request) |
+| Response | پاسخ (Response) |
+| Routing | مسیریابی (Routing) |
+| Database | پایگاه داده (Database) |
+| Authentication | احراز هویت (Authentication) |
+| Authorization | بررسی مجوز دسترسی (Authorization) |
+| Dependency Injection | تزریق وابستگی (Dependency Injection) |
+| Middleware | میان‌افزار (Middleware) |
+| Cache | کش (Cache) |
+| Framework | فریم‌ورک (Framework) |
+| FastAPI, Docker, JSON, API | املای اصلی را حفظ کنید و در صورت نیاز کارکرد را توضیح دهید. |
+
+## ۴. ساختار درس‌نامه
+
+هر درس یک هدف عملی داشته باشد. بخش‌های زیر را متناسب با موضوع انتخاب کنید. لازم نیست همهٔ درس‌ها به یک اندازه بلند باشند.
+
+۱. **عنوان و هدف** — بگویید خواننده در پایان درس چه کاری می‌تواند انجام دهد. برای نمونه، «چطور درخواست‌های نامعتبر را تشخیص دهیم؟» از «مقدمه‌ای بر مفاهیم اعتبارسنجی» دقیق‌تر است.
+
+۲. **پیش‌نیاز** — مشخص کنید خواننده چه چیزی را باید از قبل بداند. برای مرور، به بخش مرتبط پیوند بدهید. اگر می‌تواند مستقیم سراغ تمرین برود، این امکان را نشان دهید.
+
+۳. **مسئله** — با یک موقعیت واقعی یا پرسش مشخص شروع کنید. مقدمهٔ طولانی و تکرار درس قبلی را حذف کنید.
+
+۴. **توضیح و مثال** — مفهوم و دلیل استفاده از آن را توضیح دهید. با یک مثال کوچک نشان دهید چه اتفاقی می‌افتد. پیش از نمایش خروجی، از خواننده بخواهید نتیجه را پیش‌بینی کند.
+
+۵. **اجرا و بررسی** — کد و خروجی را کنار هم بیاورید. توضیح دهید کدام بخش کد باعث این نتیجه شده است. در صورت نیاز، با یک مثال نقض یا خطای رایج مرز کاربرد راه‌حل را نشان دهید.
+
+۶. **تمرین و بازخورد** — از خواننده بخواهید یکی از شرایط مثال را تغییر دهد. معیار موفقیت را بنویسید. اگر آزمون رد شد، تفاوت نتیجهٔ واقعی و مورد انتظار و یک گام برای بررسی را نشان دهید.
+
+۷. **جمع‌بندی و ادامه** — مهارتی را که خواننده تمرین کرده است به گام بعدی پروژه پیوند دهید. جزئیات تکمیلی را در «بیشتر بدانید» یا پیوند مستندات رسمی قرار دهید.
+
+## ۵. نمونهٔ بازنویسی
+
+**نثر اداری**
+
+> در صورتی که هیچ محصولی در پایگاه داده موجود نباشد، یک فهرست خالی توسط تابع مذکور بازگردانده می‌شود.
+
+**نثر محاوره‌ای**
+
+> اگه محصولی نداشته باشیم، این تابع یه لیست خالی بهمون می‌ده.
+
+**نثر پیشنهادی درس‌نامه**
+
+> اگر فروشگاه محصولی نداشته باشد، تابع یک فهرست خالی برمی‌گرداند. در خروجی، این فهرست را به شکل `[]` می‌بینید.
+
+**تمرین**
+
+> یک آزمون برای فروشگاه بدون محصول بنویسید. بررسی کنید که تابع `list_products()` در این حالت `[]` برمی‌گرداند.
+
+**نمونهٔ بازخورد**
+
+> آزمون انتظار داشت تابع `[]` برگرداند، اما مقدار `None` را دریافت کرد. وقتی هیچ محصولی پیدا نمی‌شود، تابع به کدام دستور `return` می‌رسد؟
+
+## ۶. بازبینی پیش از انتشار
+
+- [ ] هدف درس و پیش‌نیازها روشن‌اند.
+- [ ] جمله‌ها روان‌اند و هر بند یک نکتهٔ اصلی دارد.
+- [ ] لحن، شیوهٔ خطاب، واژه‌ها، فاصله‌گذاری و اعداد یکدست‌اند.
+- [ ] اصطلاح‌های تازه توضیح داده شده‌اند و شناسه‌ها و خطاها با اصل آن‌ها مطابقت دارند.
+- [ ] نمایش متن فارسی در کنار کد و ترتیب نویسه‌ها پس از کپی بررسی شده است.
+- [ ] بازبین فنی کد و آزمون‌ها را اجرا کرده و خروجی‌ها را با متن تطبیق داده است.
+- [ ] تمرین معیار موفقیت دارد و بازخورد به خواننده کمک می‌کند گام بعدی را پیدا کند.
+- [ ] یک خواننده از گروه هدف می‌تواند مفهوم را با زبان خودش توضیح دهد و تمرین را شروع کند.
 
 # Persian RTL UI
 
-Make the interface and the article readable in their own languages. Preserve the project's visual identity, content, URLs, and working English layout. Follow the requested scope for translation and copy editing.
+Preserve the project's visual identity, routes, English layout and article wording. Translate interface strings only within the requested scope.
 
 ## Set direction at the source
 
@@ -34,8 +180,8 @@ Make the interface and the article readable in their own languages. Preserve the
 
 - Prefer an existing Persian-capable font such as Estedad or Vazirmatn. Start body text at 16–18 px with a unitless line height of 1.7–1.9. Use normal letter spacing on connected script, including headings, buttons and badges. Check glyphs, diacritics and wrapping at real sizes.
 - Place primary navigation and its search on the right, with a secondary outline on the left when present. Open the primary mobile drawer from the right. Mirror directional arrows, breadcrumb separators and reading progress once. Preserve logos, search, close and media icons.
-- Check list markers, quotes, callouts, heading anchors, pagination, dropdowns and nested navigation. Give mobile controls comfortable touch targets and visible keyboard focus.
-- Localize labels, placeholders, empty states and accessible names. Use `dir="auto"` for free text and search, with a Persian-aligned empty placeholder. Use LTR for phone numbers, emails, URLs and technical fields. Handle paste and completed IME input. If search needs spelling normalization, normalize the query and index consistently without changing displayed or copied text.
+- For icon-only controls, verify that the icon is centered in its touch target and that the entire target fits inside the header in both languages. Check list markers, quotes, callouts, heading anchors, pagination, dropdowns and nested navigation. Give mobile controls comfortable touch targets and visible keyboard focus.
+- Check the locale of labels, placeholders, empty states and accessible names. Use `dir="auto"` for free text and search, with a Persian-aligned empty placeholder. Use LTR for phone numbers, emails, URLs and technical fields. Handle paste and completed IME input. If search needs spelling normalization, normalize the query and index consistently without changing displayed or copied text.
 - Link the language switcher to the equivalent page when available. Preserve fragments only when the target exists. Make a missing translation clear.
 
 ## Verify the result
