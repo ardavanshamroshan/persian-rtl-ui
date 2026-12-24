@@ -2,7 +2,7 @@
   <img src=".github/readme/banner.png" alt="Persian RTL UI" width="100%">
 </div>
 
-<p align="center"><a href="#demo">Demo</a> · <a href="#installation">Install</a> · <a href="#usage">Usage</a> · <a href="README.fa.md" lang="fa" dir="rtl">راهنمای فارسی</a></p>
+<p align="center"><a href="#persian-writing">Writing examples</a> · <a href="#what-persian-content-mode-checks">Content checks</a> · <a href="#mobile-layout">RTL demo</a> · <a href="#installation">Install</a> · <a href="#usage">Usage</a> · <a href="README.fa.md" lang="fa" dir="rtl">راهنمای فارسی</a></p>
 
 # Persian Content & RTL UI
 
@@ -49,7 +49,8 @@ Use the [writing guide](persian-rtl-ui/references/persian-content.md) for gramma
 
 ```text
 $persian-rtl-ui persian content
-Proofread docs/fa/. Fix grammar and unnatural translations. Preserve code and links.
+Review docs/fa/ without editing. Show the original and suggested wording,
+separate corrections from style choices, and flag changes to technical meaning.
 ```
 
 ### Persian RTL UI
@@ -74,10 +75,54 @@ Ask for a review to get suggestions, or ask for fixes to edit the source. If you
 
 ### Persian writing
 
-<p dir="rtl" lang="fa"><strong>پیش از ویرایش</strong> — در صورتی که درخواست ها معتبر نباشند، پیام خطا نمایش داده می شود.</p>
-<p dir="rtl" lang="fa"><strong>پس از ویرایش</strong> — اگر درخواست‌ها معتبر نباشند، پیام خطا نمایش داده می‌شود.</p>
+#### Does an empty list mean the request failed?
 
-The revision simplifies the opening and corrects half-spaces in the plural noun and verb.
+In this example, a store’s API returns an empty list when there are no products. The rewrite tells the reader what to send and how to interpret the response.
+
+<p dir="rtl" lang="fa"><strong>پیش از ویرایش</strong></p>
+<p dir="rtl" lang="fa">جهت دریافت حداکثر 3 محصول، می بایست درخواست <code dir="ltr">GET /products?limit=3</code> را ارسال نمایید. در صورتیکه فروشگاه فاقد محصول باشد ، آرایه خالی <code dir="ltr">[]</code> به همراه کد وضعیت <code dir="ltr">200 OK</code> بازگردانده می شود.</p>
+
+<p dir="rtl" lang="fa"><strong>پس از ویرایش</strong></p>
+<p dir="rtl" lang="fa">برای دریافت حداکثر ۳ محصول، درخواست <code dir="ltr">GET /products?limit=3</code> را بفرستید. اگر فروشگاه محصولی نداشته باشد، سرور کد وضعیت <code dir="ltr">200 OK</code> و آرایهٔ خالی <code dir="ltr">[]</code> را برمی‌گرداند.</p>
+
+- **Correction** — The comma belongs directly after the word. The Persian verb prefix joins with a half-space, as in <bdi dir="rtl" lang="fa">«برمی‌گرداند»</bdi>.
+- **Style choice** — <bdi dir="rtl" lang="fa">«ارسال نمایید»</bdi> is grammatical. <bdi dir="rtl" lang="fa">«بفرستید»</bdi> is shorter and fits the lesson’s tone. Naming the server also makes the action clear.
+- **Technical meaning** — <bdi dir="rtl" lang="fa">«حداکثر»</bdi> means “at most.” The response can contain fewer than three products. The digit in <code dir="ltr">limit=3</code>, the status and the empty array stay exact.
+
+<details>
+<summary>Turn the example into a short exercise</summary>
+
+<p dir="rtl" lang="fa">از کجا می‌فهمید که درخواست موفق بوده، حتی اگر فهرست محصولات خالی باشد؟</p>
+<p dir="rtl" lang="fa">کد وضعیت <code dir="ltr">200 OK</code> نشان می‌دهد که درخواست موفق بوده است. آرایهٔ خالی <code dir="ltr">[]</code> یعنی در این مثال محصولی برای نمایش وجود ندارد.</p>
+
+</details>
+
+#### A file upload message
+
+<p dir="rtl" lang="fa"><strong>پیش از ویرایش</strong></p>
+<p dir="rtl" lang="fa">حجم فایل انتخاب شده توسط شما بیشتر از 5 مگابایت می باشد، لطفا یک فایل کوچک تر انتخاب کن.</p>
+
+<p dir="rtl" lang="fa"><strong>پس از ویرایش</strong></p>
+<p dir="rtl" lang="fa">حجم فایل از ۵ مگابایت بیشتر است. فایلی با حجم ۵ مگابایت یا کمتر انتخاب کنید.</p>
+
+- **Grammar** — The original addresses the reader as <bdi dir="rtl" lang="fa">«شما»</bdi> and then switches to the informal <bdi dir="rtl" lang="fa">«انتخاب کن»</bdi>. The revised verb <bdi dir="rtl" lang="fa">«انتخاب کنید»</bdi> keeps the address consistent.
+- **Actionable wording** — “Choose a smaller file” could leave the reader stuck. A 6 MB file is smaller than a 10 MB file and still exceeds the limit.
+- **Boundary condition** — A file of exactly 5 MB is allowed here. “Under 5 MB” would change the rule.
+
+### What Persian content mode checks
+
+- **Voice and audience** — Follow the project’s tone and the reader’s experience. Distinguish an optional style change from a grammar correction.
+- **Grammar and fluency** — Check agreement, word order and ambiguous pronouns. Rephrase literal translations without changing meaning.
+- **Persian spelling and punctuation** — Check Persian <bdi dir="rtl" lang="fa">«ی»</bdi> and <bdi dir="rtl" lang="fa">«ک»</bdi>, half-spaces in <bdi dir="rtl" lang="fa">«درخواست‌ها»</bdi> and <bdi dir="rtl" lang="fa">«می‌شود»</bdi>, ezafe in <bdi dir="rtl" lang="fa">«صفحهٔ اصلی»</bdi>, quotation marks, commas and question marks.
+- **Terminology** — Use the project glossary consistently. Explain unfamiliar terms with a short example when they first appear.
+- **Lessons and feedback** — Check the goal, prerequisites, worked example, expected output and exercise criteria. Give the learner a concrete next step when a test fails.
+- **Technical accuracy** — Keep conditions, exceptions, quantities and units intact. Follow local numeral conventions in prose. Preserve code, commands, identifiers, paths, URLs, versions, original errors and output verbatim.
+
+**What stays untouched** — Preserve quotations and sample data exactly. When editing a heading, keep its ID and incoming links working. Content mode leaves layout, CSS and rendering logic alone.
+
+For a review, ask for the original passage, the proposed edit and the reason. For a rewrite, specify which files to change. Use `both` to check how the edited text wraps on screen.
+
+[Read the complete Persian writing guide](persian-rtl-ui/references/persian-content.md)
 
 ### Mobile layout
 
