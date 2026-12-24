@@ -1,0 +1,4 @@
+interface:
+  display_name: "Persian RTL UI"
+  short_description: "Build and test Persian interfaces and bilingual docs"
+  default_prompt: "Use $persian-rtl-ui to fix the Persian layout and mixed-language content, then verify both Persian and English views on mobile and desktop."
