@@ -10,7 +10,7 @@
 
 <h2 dir="rtl" lang="fa">نمونهٔ واقعی</h2>
 
-<p dir="rtl" lang="fa">این دو تصویر از <a href="https://ardavanshamroshan.github.io/system-design/fa/fundamentals/big-o">درس طراحی سیستم</a> در عرض ۳۷۵ پیکسل گرفته شده‌اند. پس از اصلاح، خط نقل‌قول در سمت راست قرار دارد، شماره‌های فارسی از لبهٔ صفحه فاصله دارند و فاصلهٔ بین سطرها بیشتر شده است.</p>
+<p dir="rtl" lang="fa">این دو تصویر از <a href="https://ardavanshamroshan.github.io/system-design/fa/fundamentals/big-o">درس طراحی سیستم</a> در عرض ۳۷۵ پیکسل گرفته شده‌اند. نماد جست‌وجو حالا وسط دکمه است و خط نقل‌قول در سمت راست دیده می‌شود. شماره‌های فارسی هم از لبهٔ صفحه فاصله دارند.</p>
 
 <table dir="rtl" lang="fa">
 <tr><th>پیش از اصلاح</th><th>پس از اصلاح</th></tr>

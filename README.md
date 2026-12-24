@@ -10,7 +10,7 @@ A [Codex skill](persian-rtl-ui/SKILL.md) and optional [Cursor rule](rules/persia
 
 ## Demo
 
-The same [System Design lesson](https://ardavanshamroshan.github.io/system-design/fa/fundamentals/big-o) at 375 px. The quote border moves to the right, Persian list numbers fit inside the page, and the text has more room between lines.
+The same [System Design lesson](https://ardavanshamroshan.github.io/system-design/fa/fundamentals/big-o) at 375 px. The search icon sits in the center of its button, the quote border moves to the right, and Persian list numbers fit inside the page.
 
 | Before | After |
 | :---: | :---: |
@@ -77,7 +77,5 @@ The paragraph reads right to left. The complete version constraint reads left to
 ```
 
 These files give the agent instructions. Your project supplies the fonts, build tools and browser tests. Ask the agent to distinguish verified results from checks it could not run.
-
-Inspired by [Maryeus’s Arabic RTL skill](https://github.com/Maryeus/rtl-skill).
 
 Created by [Ardavan Shamroshan](https://github.com/ardavanshamroshan) · [MIT license](LICENSE)
