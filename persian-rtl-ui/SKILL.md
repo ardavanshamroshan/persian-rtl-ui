@@ -1,6 +1,7 @@
 ---
 name: persian-rtl-ui
 description: Build, fix, or audit Persian (Farsi, فارسی) web interfaces and bilingual documentation. Use for RTL layout, Persian typography, mixed Persian and English content, localized navigation, forms, search, or mobile rendering. Ordinary Persian chat replies are outside this skill.
+license: MIT
 ---
 
 # Persian RTL UI

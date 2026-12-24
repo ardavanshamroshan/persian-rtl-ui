@@ -79,3 +79,5 @@ The paragraph reads right to left. The complete version constraint reads left to
 These files give the agent instructions. Your project supplies the fonts, build tools and browser tests. Ask the agent to distinguish verified results from checks it could not run.
 
 Inspired by [Maryeus’s Arabic RTL skill](https://github.com/Maryeus/rtl-skill).
+
+Created by [Ardavan Shamroshan](https://github.com/ardavanshamroshan) · [MIT license](LICENSE)
