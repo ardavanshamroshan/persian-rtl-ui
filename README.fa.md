@@ -6,6 +6,10 @@
 
 <h1 dir="rtl" lang="fa">ویرایش محتوای فارسی و اصلاح رابط کاربری راست‌به‌چپ</h1>
 
+<p dir="rtl" lang="fa"><a href="https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.0/mixed-text.html">مثال عملی</a> · <a href="https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.0">دریافت نسخهٔ <bdi dir="ltr">v1.0.0</bdi></a> · <a href="docs/evaluation.md">نتیجهٔ ارزیابی به انگلیسی</a></p>
+
+<p dir="rtl" lang="fa">فایل نمونه را در مرورگر باز کنید و ترتیب نویسه‌های مسیر و درخواست را پس از کپی بررسی کنید.</p>
+
 <p dir="rtl" lang="fa">با یک بار نصب <a href="persian-rtl-ui/SKILL.md">این مهارت</a> می‌توانید متن فارسی را ویرایش کنید، چیدمان صفحه را اصلاح کنید یا هر دو کار را با هم انجام دهید. نام مهارت همچنان <code dir="ltr">$persian-rtl-ui</code> است.</p>
 
 <p dir="rtl" lang="fa">این مهارت را هنگام نوشتن مستندات دوزبانه ساختم. گاهی فقط جمله‌بندی یک درس نیاز به اصلاح داشت. گاهی هم متن درست بود، ولی شمارهٔ فهرست در موبایل از صفحه بیرون می‌زد یا مسیر فایل وارونه دیده می‌شد. برای همین می‌توانید ویرایش متن، اصلاح چیدمان یا هر دو را به‌ترتیب انتخاب کنید.</p>
@@ -17,6 +21,10 @@
 ```sh
 npx skills add ardavanshamroshan/persian-rtl-ui --skill persian-rtl-ui --agent codex
 ```
+
+<p dir="rtl" lang="fa">در گفت‌وگویی تازه، <code dir="ltr">$persian-rtl-ui</code> را انتخاب کنید و این درخواست را بفرستید.</p>
+
+<blockquote dir="rtl" lang="fa">متن فارسی و چیدمان این صفحه را جداگانه بررسی کن. دستورها و نشانی‌ها را تغییر نده. فقط گزارش بده.</blockquote>
 
 <details>
 <summary dir="rtl" lang="fa">نصب دستی یا به‌روزرسانی کدکس</summary>

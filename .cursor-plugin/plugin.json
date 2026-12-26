@@ -1,0 +1,24 @@
+{
+  "name": "persian-rtl-ui",
+  "displayName": "Persian Content & RTL UI",
+  "version": "1.0.0",
+  "description": "Proofread Persian, isolate code in bidirectional text and review right-to-left layouts.",
+  "author": {
+    "name": "Ardavan Shamroshan",
+    "url": "https://github.com/ardavanshamroshan"
+  },
+  "license": "MIT",
+  "homepage": "https://ardavanshamroshan.github.io/ai-skills/skills/persian-rtl-ui",
+  "repository": "https://github.com/ardavanshamroshan/persian-rtl-ui",
+  "keywords": [
+    "persian",
+    "farsi",
+    "rtl",
+    "localization",
+    "internationalization"
+  ],
+  "logo": "./.cursor-plugin/logo.svg",
+  "skills": [
+    "./persian-rtl-ui/"
+  ]
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نمایش دستورها در متن فارسی</title>
+<style>
+  :root {color-scheme:light dark; --accent:light-dark(#115b63,#83ded5)}
+  body {margin:0 auto; max-width:42rem; padding:clamp(1rem,5vw,3rem); font:1.125rem/1.9 Tahoma,Arial,sans-serif}
+  h1 {font-size:clamp(1.45rem,4vw,2.1rem); line-height:1.5}
+  h2 {font-size:1.15rem; color:var(--accent)}
+  section {border-block-start:1px solid #87969877; margin-block-start:1.5rem}
+  code {font:0.93em/1.6 monospace; overflow-wrap:anywhere; color:var(--accent)}
+  ol {padding-inline-start:2rem; list-style-type:persian}
+  li {padding-inline-start:.35rem; margin-block:.8rem}
+  blockquote {margin-inline:0; border-inline-start:.25rem solid var(--accent); padding-inline-start:1rem}
+</style>
+<main>
+<h1>نمایش دستورها در متن فارسی</h1>
+<p>در این مثال، متن را از راست به چپ و هر عبارت فنی را از چپ به راست می‌خوانیم. صفحه را باریک کنید و ترتیب نویسه‌ها را پس از کپی بررسی کنید.</p>
+<section>
+<h2>دریافت فهرست محصولات</h2>
+<ol>
+<li>فایل <bdi dir="ltr"><code>src/api/products.py</code></bdi> را باز کنید.</li>
+<li>برای دریافت حداکثر ۳ محصول، درخواست <bdi dir="ltr"><code>GET /products?limit=3</code></bdi> را بفرستید.</li>
+<li>اگر فروشگاه محصولی نداشته باشد، سرور آرایهٔ خالی <bdi dir="ltr"><code>[]</code></bdi> را با وضعیت <bdi dir="ltr"><code>200 OK</code></bdi> برمی‌گرداند.</li>
+</ol>
+</section>
+<section>
+<h2>مرز عبارت فنی</h2>
+<blockquote>برای نصب <bdi dir="ltr"><code>FastAPI &gt;= 0.100</code></bdi>، نسخهٔ پایتون را بررسی کنید.</blockquote>
+<p>ویرگول فارسی بیرون از عبارت است. هنگام کپی، عدد نسخه، علامت مقایسه و فاصله‌ها باید بدون تغییر بمانند.</p>
+</section>
+</main>
+</html>

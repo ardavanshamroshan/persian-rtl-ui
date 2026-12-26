@@ -6,19 +6,30 @@
 
 # Persian Content & RTL UI
 
+[Handbook](https://ardavanshamroshan.github.io/ai-skills/skills/persian-rtl-ui) · [Release v1.0.0](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.0) · [30-second walkthrough](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.0/persian-rtl-ui.mp4) · [Evaluation](docs/evaluation.md)
+
+[Compare the mobile screenshots](#mobile-layout) or [download the standalone Persian page](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.0/mixed-text.html). Open it locally and copy the path, API request and version expression. [HTML source](examples/mixed-text.html) · [W3C guidance](https://www.w3.org/International/articles/inline-bidi-markup/)
+
 I built this while writing bilingual documentation. Sometimes I needed to rewrite a sentence. Other times a list marker fell off the screen or a path appeared backwards. The three modes let me edit the copy, fix the layout or check both in sequence.
 
 Install [one skill](persian-rtl-ui/SKILL.md) to edit Persian writing, fix right-to-left layouts, or do both. Use `$persian-rtl-ui` in Codex or the project rule in Cursor.
 
 ## Installation
 
-Run this once in your project with Node.js installed.
+Run this once in your project with Node.js and Git installed. Replace `codex` with `cursor` for the Cursor skill.
 
 ```sh
 npx skills add ardavanshamroshan/persian-rtl-ui --skill persian-rtl-ui --agent codex
 ```
 
-Open a fresh Codex chat. Both guides are included. If you already installed the skill manually, update that copy instead of installing a second one.
+Open a fresh chat and try the following prompt.
+
+```text
+$persian-rtl-ui both
+Review this page. Separate wording issues from layout issues. Keep every command and URL intact. Report only.
+```
+
+Both guides are included. If you already installed the skill manually, update that copy instead of installing a second one.
 
 <details>
 <summary>Manual installation or update for Codex</summary>
@@ -145,5 +156,17 @@ The paragraph reads right to left. The complete version constraint reads left to
 ```
 
 These files give the agent instructions. Your project supplies the fonts, build tools and browser tests. Ask the agent to distinguish verified results from checks it could not run.
+
+## Installation and compatibility
+
+Use the Skills CLI for a single skill or the [release ZIP](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.0) for a complete package. The ZIP contains `skills/` and a Cursor plugin manifest. For a manual project install, copy the desired skill directory, including its supporting files, into `.agents/skills/` for Codex or `.cursor/skills/` for Cursor. Keep a single copy per agent.
+
+| Target | Scope |
+| --- | --- |
+| Codex | Project skill and example prompt |
+| Cursor | Project skill or packaged plugin |
+| Claude Code and GitHub Copilot | Agent Skills format, editor behavior unverified |
+
+Use the [optional Cursor rule](rules/persian-rtl-ui.mdc) as an alternative to the skill.
 
 Created by [Ardavan Shamroshan](https://github.com/ardavanshamroshan) · [MIT license](LICENSE)
