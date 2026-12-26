@@ -6,7 +6,9 @@
 
 # Persian Content & RTL UI
 
-Install [one skill](persian-rtl-ui/SKILL.md) to edit Persian writing, fix right-to-left layouts, or do both. The existing name `$persian-rtl-ui` still works.
+I built this while writing bilingual documentation. Sometimes I needed to rewrite a sentence. Other times a list marker fell off the screen or a path appeared backwards. The three modes let me edit the copy, fix the layout or check both in sequence.
+
+Install [one skill](persian-rtl-ui/SKILL.md) to edit Persian writing, fix right-to-left layouts, or do both. Use `$persian-rtl-ui` in Codex or the project rule in Cursor.
 
 ## Installation
 
