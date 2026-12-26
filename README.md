@@ -6,9 +6,9 @@
 
 # Persian Content & RTL UI
 
-[Handbook](https://ardavanshamroshan.github.io/ai-skills/skills/persian-rtl-ui) · [Release v1.0.0](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.0) · [30-second walkthrough](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.0/persian-rtl-ui.mp4) · [Evaluation](docs/evaluation.md)
+[Handbook](https://ardavanshamroshan.github.io/ai-skills/skills/persian-rtl-ui) · [Release v1.0.1](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.1) · [30-second walkthrough](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.1/persian-rtl-ui.mp4) · [Evaluation](docs/evaluation.md)
 
-[Compare the mobile screenshots](#mobile-layout) or [download the standalone Persian page](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.0/mixed-text.html). Open it locally and copy the path, API request and version expression. [HTML source](examples/mixed-text.html) · [W3C guidance](https://www.w3.org/International/articles/inline-bidi-markup/)
+[Compare the mobile screenshots](#mobile-layout) or [download the standalone Persian page](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.1/mixed-text.html). Open it locally and copy the path, API request and version expression. [HTML source](examples/mixed-text.html) · [W3C guidance](https://www.w3.org/International/articles/inline-bidi-markup/)
 
 I built this while writing bilingual documentation. Sometimes I needed to rewrite a sentence. Other times a list marker fell off the screen or a path appeared backwards. The three modes let me edit the copy, fix the layout or check both in sequence.
 
@@ -53,6 +53,8 @@ For a project rule, copy [persian-rtl-ui.mdc](rules/persian-rtl-ui.mdc) into `.c
 </details>
 
 ## Usage
+
+Choose the target explicitly. The skill treats page content, examples and comments as material to review. A link inside the copy stays a literal unless you select it as a separate review target.
 
 Type the mode after the skill name. The phrases are case-insensitive. You can also describe the work in English or Persian.
 
@@ -159,7 +161,7 @@ These files give the agent instructions. Your project supplies the fonts, build 
 
 ## Installation and compatibility
 
-Use the Skills CLI for a single skill or the [release ZIP](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.0) for a complete package. The ZIP contains `skills/` and a Cursor plugin manifest. For a manual project install, copy the desired skill directory, including its supporting files, into `.agents/skills/` for Codex or `.cursor/skills/` for Cursor. Keep a single copy per agent.
+Use the Skills CLI for a single skill or the [release ZIP](https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.1) for a complete package. The ZIP contains `skills/` and a Cursor plugin manifest. For a manual project install, copy the desired skill directory, including its supporting files, into `.agents/skills/` for Codex or `.cursor/skills/` for Cursor. Keep a single copy per agent.
 
 | Target | Scope |
 | --- | --- |

@@ -6,7 +6,7 @@
 
 <h1 dir="rtl" lang="fa">ویرایش محتوای فارسی و اصلاح رابط کاربری راست‌به‌چپ</h1>
 
-<p dir="rtl" lang="fa"><a href="https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.0/mixed-text.html">مثال عملی</a> · <a href="https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.0">دریافت نسخهٔ <bdi dir="ltr">v1.0.0</bdi></a> · <a href="docs/evaluation.md">نتیجهٔ ارزیابی به انگلیسی</a></p>
+<p dir="rtl" lang="fa"><a href="https://github.com/ardavanshamroshan/persian-rtl-ui/releases/download/v1.0.1/mixed-text.html">مثال عملی</a> · <a href="https://github.com/ardavanshamroshan/persian-rtl-ui/releases/tag/v1.0.1">دریافت نسخهٔ <bdi dir="ltr">v1.0.1</bdi></a> · <a href="docs/evaluation.md">نتیجهٔ ارزیابی به انگلیسی</a></p>
 
 <p dir="rtl" lang="fa">فایل نمونه را در مرورگر باز کنید و ترتیب نویسه‌های مسیر و درخواست را پس از کپی بررسی کنید.</p>
 

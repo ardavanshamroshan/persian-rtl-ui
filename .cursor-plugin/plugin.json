@@ -1,7 +1,7 @@
 {
   "name": "persian-rtl-ui",
   "displayName": "Persian Content & RTL UI",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Proofread Persian, isolate code in bidirectional text and review right-to-left layouts.",
   "author": {
     "name": "Ardavan Shamroshan",
